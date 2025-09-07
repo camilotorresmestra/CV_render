@@ -34,5 +34,5 @@ def process_text(yaml_string, tickle_box=False):  # Added tickle_box argument
 iface = gr.Interface(fn=process_text, inputs=["text", gr.Checkbox(label="Tickle Box")], outputs="file")
 
 
-iface.launch(server_name="0.0.0.0", server_port=7860, share=True, share_name="CV_Render")
+iface.launch(share=True)
 

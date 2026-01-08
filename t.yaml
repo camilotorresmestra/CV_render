@@ -1,0 +1,124 @@
+cv:
+  name: "Camilo Torres Mestra"
+  website: "https://milodatalabs.com"
+  email: "camilotorresmestra@gmail.com"
+  phone: "+573223204523"
+  social_networks:
+    - network: "LinkedIn"
+      username: "camilotorresmestra"
+    - network: "GitHub"
+      username: "camilotorresmestra"
+
+  sections:
+    profile:
+      - "Mid-level Data Engineer with 3+ years of hands-on experience building scalable data pipelines, orchestrating ELT/ETL workflows, and designing cloud-native data solutions. Strong practical background in Python, SQL, Spark, Kafka, Airflow, dbt, and modern warehousing. Experienced with GCP, Azure, Kubernetes, and governance frameworks that enhance observability, reliability, and compliance."
+
+    skills:
+      - label: "Programming"
+        details: "Python, SQL, Java"
+      - label: "Data Engineering"
+        details: "ETL/ELT, Apache Spark, Kafka, Airflow, dbt, Data Modeling"
+      - label: "Cloud & DevOps"
+        details: "GCP, Azure, AWS, Docker, Kubernetes, Jenkins"
+      - label: "Databases & Warehousing"
+        details: "BigQuery, Snowflake, PostgreSQL, MongoDB"
+      - label: "Data Governance"
+        details: "Purview, DataHub, Atlas"
+      - label: "Visualization"
+        details: "LookerStudio, Tableau, PowerBI"
+      - label: "Familiar with"
+        details: "Apache Flink, Terraform, Helm"
+
+    education:
+      - institution: "Universidad de los Andes"
+        degree: "MS"
+        area: "Information Engineering (MINE)"
+        start_date: "2025-08"
+        end_date: present
+        highlights:
+          - "Focus: Data Engineering, Big Data, Cloud, Governance"
+
+      - institution: "Universidad Nacional de Colombia"
+        degree: "BS"
+        area: "Mechatronics Engineering"
+        end_date: "2021-12"
+        highlights:
+          - "Coursework: Database Systems, Algorithms, Statistics, AI/ML"
+
+      - institution: "Universidad Nacional de Colombia"
+        degree: "Diploma"
+        area: "Big Data Analysis & ML Techniques"
+        end_date: "2022-08"
+        highlights:
+          - "Coursework: Big Data, AI/ML, Visualization"
+
+    experience:
+      - company: "Jefferson Capital LLC"
+        position: "Data Management Analyst"
+        location: "Bogotá, Colombia"
+        start_date: "2025-04"
+        end_date: present
+        summary: "Supporting large-scale financial data operations through ETL automation, governance frameworks, and analytics engineering."
+        highlights:
+          - 'Developed automated ETL pipelines in Azure Synapse + SQL Server for NPL datasets, improving auditability and regulatory compliance.'
+          - 'Implemented Microsoft Purview for lineage and metadata, accelerating compliance reporting by 30%.'
+          - 'Enhanced Service Desk & Maintenance dashboards, reducing ad-hoc SQL workload by 20% and improving decision speed.'
+
+      - company: "Kiwibot"
+        position: "Data Engineer"
+        location: "Remote"
+        start_date: "2023-11"
+        end_date: "2024-12"
+        summary: "Led data platform development across streaming, orchestration, and governance initiatives for robotics operations."
+        highlights:
+          - 'Implemented the company’s first governance program (Purview + DataHub), reducing data quality incidents by 45%.'
+          - 'Built real-time data pipelines using Kafka, Spark, and Airflow, strengthening observability and reducing latency.'
+          - 'Containerized data services with Docker/Kubernetes, improving deployment efficiency and reliability.'
+      
+      - company: "Kiwibot"
+        position: "Data Analyst"
+        location: "Remote / Boston, MA"
+        start_date: "2022-03"
+        end_date: "2023-10"
+        summary: "Delivered analytics automation, predictive modeling, and data quality improvements supporting robotics fleet operations, progressing from Intern to Analyst."
+        highlights:
+        - 'Automated manual reporting workflows using dbt + LookerStudio to remove recurring bottlenecks, saving ~30 hours/week across operations.'
+        - 'Developed Spark-based predictive maintenance models to address unplanned downtime, reducing incident frequency by 12%.'
+        - 'Improved data quality compliance by 60% by implementing anomaly detection rules for high-variance telemetry feeds.'
+        - 'Designed and maintained dashboards aligned with operational KPIs, improving decision-making speed for management and engineering teams.'
+        - 'Provided ongoing analytics support to Service Desk & Maintenance teams, using diagnostics and alerts to accelerate issue resolution.'
+
+
+      - company: "DentalCore"
+        position: "Junior IoT Engineer"
+        location: "Bogotá, Colombia"
+        start_date: "2021-08"
+        end_date: "2022-02"
+        summary: "Developed IoT-enabled monitoring solutions and analytics for manufacturing optimization."
+        highlights:
+          - 'Built real-time monitoring system for production lines, reducing idle time by 23%.'
+          - 'Applied simulations and statistical analysis to identify bottlenecks and optimize throughput.'
+          - 'Published research demonstrating practical industrial analytics methods.'
+
+    projects:
+      - name: "Data Pipeline Optimization"
+        date: "2023"
+        summary: "Cloud migration of analytics pipelines to modern data warehouses."
+        highlights:
+          - 'Refactored pipelines into dbt + BigQuery/Snowflake, reducing error rates by 40%.'
+          - 'Implemented automated quality checks ensuring safe dataset transitions across systems.'
+
+      - name: "Predictive Maintenance ML Pipeline"
+        date: "2022"
+        summary: "Streaming ML workflow for robotics predictive maintenance."
+        highlights:
+          - 'Built Spark + Kafka ingestion pipeline enabling continuous feature updates and retraining.'
+          - 'Integrated human-in-the-loop validation to improve model precision and reduce downtime.'
+
+      - name: "Data Governance in Financial Services"
+        date: "2025"
+        summary: "Enterprise governance architecture for financial compliance and metadata standardization."
+        highlights:
+          - 'Established Purview-based lineage, cataloging, and secure access controls.'
+          - 'Defined trusted metadata foundations enabling regulatory and operational reporting.'
+

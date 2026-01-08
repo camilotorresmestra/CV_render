@@ -464,7 +464,7 @@
 
 
 #one-col-entry(
-  content: [Skilled Data Engineer with 3+ years of experience in #strong[ETL pipelines, Big Data frameworks, and scalable cloud solutions]. Proficient in Python and #strong[PySpark], with expertise in #strong[data governance, distributed computing, and data quality assurance]. Strong experience in #strong[GCP and Azure ecosystems]. Advanced English proficiency \(C1\).]
+  content: [Skilled Data Engineer with experience in Python, Java, and Scala. 3 years of experience building and maintaining data architectures, integrating systems, and automating pipelines for data-driven solutions. Proficient in distributed computing with Spark and Databricks, pipeline orchestration in Azure Data Factory, and supporting end-to-end MLOps workflows in real-time environments.]
 )
 
 
@@ -472,11 +472,11 @@
 
 
 #one-col-entry(
-  content: [#strong[Programming Languages:] Python \(Very Proficient\), SQL, Bash]
+  content: [#strong[Programming Languages:] Python \(Very Proficient\), Java, Scala, SQL]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Database Management:] PostgreSQL, BigQuery, MongoDB, SQL Server]
+  content: [#strong[Database Management:] PostgreSQL, BigQuery, MongoDB, Snowflake]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
@@ -488,15 +488,15 @@
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Cloud Platforms:] Google Cloud Platform \(GCP\), Azure, AWS]
+  content: [#strong[Cloud Platforms:] GCP, Azure, AWS]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Big Data & Technologies:] PySpark, Spark, Kafka, dbt, Dataflow, Pub\/Sub]
+  content: [#strong[Technologies:] Spark, Hadoop, Azure Data Factory, Azure Databricks, Kafka, dbt]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Additional Skills:] Advanced English proficiency \(C1\), Agile methodologies, cross-functional teamwork]
+  content: [#strong[Additional Skills:] English C1, Agile methodologies, effective communication, entrepreneurial mindset]
 )
 
 
@@ -515,7 +515,7 @@
 #block(
   [
     #set par(spacing: 0pt)
-    #v(design-highlights-top-margin);#highlights([#strong[Related Coursework:] Database Oriented Systems, Data Structures & Algorithms, Statistics, AI & ML Techniques],)
+    #v(design-highlights-top-margin);#highlights([#strong[Related Coursework:] Data Structures & Algorithms, Database Oriented Systems, Software Engineering, Statistics, ML Techniques],)
   ],
   inset: (
     left: design-entries-left-and-right-margin,
@@ -536,28 +536,7 @@
 #block(
   [
     #set par(spacing: 0pt)
-    #v(design-highlights-top-margin);#highlights([#strong[Related Coursework:] AI & ML Techniques, Big Data, Data Analysis & Visualization],)
-  ],
-  inset: (
-    left: design-entries-left-and-right-margin,
-    right: design-entries-left-and-right-margin,
-  ),
-)
-
-#v(design-entries-vertical-space-between-entries)
-// YES DATE, NO DEGREE
-#two-col-entry(
-  left-content: [
-    #strong[Universidad de los Andes], MSc in Data Engineering 
-  ],
-  right-content: [
-    Dec 2026
-  ],
-)
-#block(
-  [
-    #set par(spacing: 0pt)
-    #v(design-highlights-top-margin);#highlights([#strong[Relevant Coursework:] Distributed Systems, Advanced ETL Pipelines, Big Data Processing with PySpark, Cloud Data Warehousing, Data Governance],)
+    #v(design-highlights-top-margin);#highlights([#strong[Related Coursework:] Big Data, Distributed Computing, Predictive Modeling, Data Analysis & Visualization],)
   ],
   inset: (
     left: design-entries-left-and-right-margin,
@@ -572,7 +551,22 @@
 
 #two-col-entry(
   left-content: [
-    #strong[Data Engineer], Kiwibot -- Remote
+    #strong[Data Management Analyst], Jefferson Capital, LLC -- Bogota, Colombia
+  ],
+  right-content: [
+    Apr 2025 – present
+  ],
+)
+#one-col-entry(
+  content: [
+    #v(design-highlights-top-margin);#highlights([Designed and deployed scalable data solutions on Azure, integrating Data Factory and Synapse for optimized pipeline orchestration and deployment.],[Led the development and automation of ETL workflows for ingestion, transformation, and storage of Non-Performing Loan \(NPL\) data, aligning with regulatory and risk evaluation requirements.],[Engineered enterprise-grade SQL-based data models, ensuring consistency, scalability, and efficient downstream access for analytics and ML workflows.],[Partnered with cross-functional teams to translate complex data challenges into actionable architectures supporting customer-centric financial insights.],)
+  ],
+)
+
+#v(design-entries-vertical-space-between-entries)
+#two-col-entry(
+  left-content: [
+    #strong[Data Engineer], kiwibot -- Remote
   ],
   right-content: [
     Nov 2023 – Dec 2024
@@ -580,14 +574,14 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Designed and optimized #strong[PySpark-based ETL pipelines] in GCP, reducing processing time by 40\% and improving scalability.],[Led the implementation of a #strong[Data Governance program], reducing data-related support tickets by 45\%.],[Enhanced #strong[data observability and reliability] by 70\%, enabling more accurate decision-making.],)
+    #v(design-highlights-top-margin);#highlights([Led the development of data pipelines supporting MLOps for a computer vision system deployed in collaboration with the Department of Transportation \(DOT\) in Washington, DC.],[Built a robust framework to ingest and store geolocated image data captured by autonomous robots, supporting real-time mapping of transit signals and accessibility infrastructure.],[Enhanced data observability and validation mechanisms for edge-streamed data, boosting system reliability and decision-making accuracy by over 70\%.],[Drove adoption of scalable distributed processing using Spark and Databricks, ensuring low-latency inference and continuous training of CV models.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Data Analyst], Kiwibot -- Remote
+    #strong[Data Analyst], kiwibot -- Remote
   ],
   right-content: [
     Aug 2022 – Oct 2023
@@ -595,14 +589,14 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Developed predictive maintenance models in Python and SQL, reducing incident rates by 12\%.],[Automated #strong[reporting in LookerStudio], saving \~30 hours of manual work weekly.],[Built scalable #strong[data pipelines and dashboards] to support Service Desk operations with real-time insights.],)
+    #v(design-highlights-top-margin);#highlights([Served as primary data analyst for Maintenance and Service Desk units, automating key reporting workflows and improving decision-making processes.],[Developed predictive maintenance models leveraging time series and usage metrics, leading to a 12\% decrease in incident frequency.],[Built dashboards in LookerStudio, saving \~30 hours per week of manual reporting and enhancing transparency for stakeholders.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Data Analyst Intern], Kiwibot -- Boston, MA
+    #strong[Data Analyst Intern], kiwibot -- Boston, MA
   ],
   right-content: [
     Mar 2022 – Aug 2022
@@ -610,14 +604,14 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Performed exploratory data analysis and anomaly detection on operational datasets, uncovering key trends.],[Collaborated on #strong[data governance practices], improving compliance with data quality standards by 60\%.],[Designed dashboards in LookerStudio, driving actionable insights for management.],)
+    #v(design-highlights-top-margin);#highlights([Performed EDA on operational datasets, identifying anomalies and trends that informed product and engineering adjustments.],[Contributed to data documentation and governance strategy, raising data quality compliance by 60\% within the organization.],[Designed management-level dashboards, facilitating data-driven operational oversight using LookerStudio.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Junior IoT Engineer], DentalCore -- Bogotá, Colombia
+    #strong[Junior IoT Engineer], DentalCore -- Bogota, Colombia
   ],
   right-content: [
     Aug 2021 – Feb 2022
@@ -625,7 +619,7 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Developed an IoT-enabled data collection system with relational DBs to monitor production in real time, reducing idle time by 23\%.],[Built #strong[simulation models] to optimize workflows and resource allocation.],[Implemented a #strong[dashboard for real-time monitoring], improving decision-making and minimizing downtime.],)
+    #v(design-highlights-top-margin);#highlights([Developed a production monitoring system using relational databases and IoT devices, reducing idle time by 23\%.],[Created simulations and statistical models to optimize workflow efficiency and resource usage across production units.],[Implemented a real-time dashboard to visualize production metrics, significantly improving operational awareness and agility.],)
   ],
 )
 
@@ -636,6 +630,21 @@
 
 #two-col-entry(
   left-content: [
+    #strong[Accessibility Mapping with DDOT in Washington DC] 
+  ],
+  right-content: [
+    2024
+  ],
+)
+#one-col-entry(
+  content: [
+    #v(design-highlights-top-margin);#highlights([Coordinated a project where Kiwibots traveled the streets of Washington DC, collecting photos and metadata to support accessibility mapping for infrastructure planning.],[Utilized AI and computer vision models to detect and classify transit signals, ramps, tactile paths, and decay conditions for urban accessibility.],[Developed a visual dashboard for the DDOT, enabling data-driven decisions for improving mobility across vulnerable populations.],)
+  ],
+)
+
+#v(design-entries-vertical-space-between-entries)
+#two-col-entry(
+  left-content: [
     #strong[Data Pipeline Optimization for Scalability] 
   ],
   right-content: [
@@ -644,7 +653,7 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Migrated data pipelines to GCP using #strong[PySpark, dbt, and BigQuery], ensuring scalability and robust validation.],[Optimized performance with advanced monitoring, improving pipeline reliability.],)
+    #v(design-highlights-top-margin);#highlights([Migrated on-prem ETL pipelines to scalable cloud-based solutions using GCP and BigQuery, improving pipeline throughput and resilience.],[Integrated geographic data layers to optimize delivery routes and mapped urban transit points in coordination with DDOT.],)
   ],
 )
 
@@ -654,12 +663,27 @@
     #strong[ML Model for Predictive Maintenance] 
   ],
   right-content: [
+    2022–2023
+  ],
+)
+#one-col-entry(
+  content: [
+    #v(design-highlights-top-margin);#highlights([Designed and deployed a predictive maintenance model using historical logs, telemetry, and geospatial data to forecast failures and improve intervention planning.],[Built a scalable training pipeline using PySpark, GCP, and Databricks, integrating human-in-the-loop validation and continuous learning mechanisms.],)
+  ],
+)
+
+#v(design-entries-vertical-space-between-entries)
+#two-col-entry(
+  left-content: [
+    #strong[Currency Price Forecasting with Social and Financial Data] 
+  ],
+  right-content: [
     2022
   ],
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Designed an ML model pipeline for predictive maintenance with #strong[continuous training and monitoring].],[Applied #strong[human-in-the-loop validation], ensuring adoption and reliability.],)
+    #v(design-highlights-top-margin);#highlights([Scraped large-scale financial market data and Twitter posts to gather real-time sentiment around USD\/COP exchange rate fluctuations.],[Applied NLP techniques for sentiment analysis and trained ML models to predict currency movement trends.],[Developed ETL pipelines using PySpark and deployed preprocessing and training logic on GCP, ensuring scalability and automation.],)
   ],
 )
 
@@ -674,7 +698,7 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Led a team to build an autonomous car simulation using Python, ROS, and Microsoft AirSim.],[Developed energy-efficient driving strategies and presented results successfully to competition judges.],)
+    #v(design-highlights-top-margin);#highlights([Led a multidisciplinary team to develop a robotics solution for an autonomous car, using Python and ROS for control algorithms and deployment on Microsoft Cloud AirSim.],[Created a virtual simulation environment to identify optimal autonomous vehicle pathways and route navigation strategies in a defined geographic space.],[Overcame the challenges of coordinating a fully remote team during the COVID pandemic, ensuring effective collaboration and communication across time zones to meet project milestones.],)
   ],
 )
 
